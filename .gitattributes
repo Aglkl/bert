@@ -1,0 +1,2 @@
+model/bert/*.pt filter=lfs diff=lfs merge=lfs -text
+src/bert/bert_base_chinese/*.safetensors filter=lfs diff=lfs merge=lfs -text

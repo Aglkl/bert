@@ -1,0 +1,13 @@
+.idea/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.ai_session.md
+
+src/bert/__pycache__/
+config/__pycache__/
+
+*.log
+logs/
