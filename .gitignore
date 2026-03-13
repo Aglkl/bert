@@ -11,3 +11,6 @@ config/__pycache__/
 
 *.log
 logs/
+
+model/bert/bert_classifier_model.pt
+src/bert/bert_base_chinese/model.safetensors
