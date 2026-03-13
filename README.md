@@ -107,12 +107,12 @@ pip install torch transformers scikit-learn tqdm flask streamlit requests matplo
 
 ## 模型文件说明
 
-为了保证公开仓库克隆和上传稳定，当前 GitHub 仓库**不直接附带**以下超大模型文件：
+为了保证公开仓库克隆和同步稳定，当前仓库不再跟踪以下超大模型文件：
 
 - `model/bert/bert_classifier_model.pt`：微调后的分类模型
 - `src/bert/bert_base_chinese/model.safetensors`：本地预训练 BERT 权重
 
-当前仓库的行为如下：
+当前代码行为如下：
 
 - 如果本地 `bert_base_chinese/model.safetensors` 不存在，代码会自动回退到 HuggingFace 的 `bert-base-chinese`
 - 如果微调后的 `bert_classifier_model.pt` 不存在，预测脚本会明确提示“请先训练模型”
@@ -223,7 +223,7 @@ python .\src\bert\_06_data_visualization.py
 
 ## 配置说明
 
-项目原先将根路径写死为 Windows 本地绝对路径。当前仓库已经修正为**动态计算项目根目录**，因此在其他机器克隆后也可以直接运行，不再依赖固定磁盘路径。
+项目原先将根路径写死为 Windows 本地绝对路径。当前仓库已经修正为动态计算项目根目录，因此在其他机器克隆后也可以直接运行，不再依赖固定磁盘路径。
 
 主配置文件：
 
@@ -248,10 +248,9 @@ python .\src\bert\_06_data_visualization.py
 - `LLM_chapter02` 章节化代码和数据
 - Flask 推理接口
 - Streamlit 页面
-- 训练好的分类模型
-- 本地 `bert-base-chinese` 权重
+- 训练脚本与可视化图表
 
-因此仓库更接近一个“可直接运行的实验项目”，而不是最小化代码模板。
+因此仓库更接近一个“可直接继续开发和训练的实验项目”，而不是只读展示模板。
 
 ## 常见问题
 
